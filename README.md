@@ -1,5 +1,9 @@
 # NGA 论坛轻客户端（nga-forum-lite）
 
+[![CI](https://github.com/knismooth/nga-forum-lite/actions/workflows/ci.yml/badge.svg)](https://github.com/knismooth/nga-forum-lite/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/knismooth/nga-forum-lite)](https://github.com/knismooth/nga-forum-lite/releases)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 一个干净、轻量的 NGA 论坛第三方 Android 客户端：**无广告、无商城、无游戏、无 VIP**，只保留浏览与发帖所需的功能。
 
 > **非官方项目**：本项目由社区开发者独立开发，与 NGA（艾泽拉斯国家地理）/ 178 官方无任何关联，不代表官方立场。
