@@ -1,0 +1,54 @@
+{
+  "code": 0,
+  "msg": "",
+  "result": [
+    {
+      "id": 0,
+      "_id": "other",
+      "name": "网事杂谈",
+      "groups": [
+        {
+          "name": "网事杂谈",
+          "id": 10004,
+          "info": "",
+          "forums": [
+            {"fid": -7, "name": "网事杂谈", "bit": 1, "is_forumlist": false, "id": -7, "icon": ""},
+            {"fid": "-7955747", "name": "晴风村", "info": "情感生活", "is_forumlist": false, "id": "-7955747", "icon": ""}
+          ]
+        },
+        {
+          "name": "IT软硬件",
+          "id": 10005,
+          "info": "",
+          "forums": [
+            {"fid": 334, "name": "PC硬件配置", "info": "装机讨论", "is_forumlist": false, "id": 334, "icon": ""}
+          ]
+        }
+      ]
+    },
+    {
+      "id": 0,
+      "_id": "wow",
+      "name": "魔兽世界",
+      "groups": [
+        {
+          "name": "艾泽拉斯议事厅",
+          "id": 10000,
+          "info": "",
+          "forums": [
+            {"fid": 7, "name": "艾泽拉斯议事厅", "info": "魔兽主讨论区", "nameS": "议事厅", "bit": 9, "is_forumlist": false, "id": 7, "icon": ""}
+          ]
+        }
+      ]
+    }
+  ],
+  "forum_recommend": {
+    "id": 0,
+    "_id": "new",
+    "name": "推荐版块",
+    "groups": [
+      {"name": "推荐版块", "id": 10016, "info": "", "forums": [{"fid": 7, "name": "艾泽拉斯议事厅 - Hall of Azeroth", "info": "", "is_forumlist": false, "id": 7, "icon": ""}]}
+    ]
+  },
+  "forum_icon_pre": "http://img4.nga.cn/ngabbs/nga_classic/f/app/"
+}

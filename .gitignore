@@ -1,0 +1,28 @@
+# 构建产物
+*.iml
+.gradle/
+build/
+**/build/
+.kotlin/
+captures/
+.externalNativeBuild/
+.cxx/
+
+# 本机配置与签名（绝不可提交）
+local.properties
+.idea/
+.DS_Store
+keystore/*.jks
+keystore/*.keystore
+*.jks
+*.keystore
+
+# 产物包
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# 日志与临时文件
+*.log
+*.hprof

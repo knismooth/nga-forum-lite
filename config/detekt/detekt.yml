@@ -1,0 +1,52 @@
+# detekt 质量基线（buildUponDefaultConfig=true，此处覆盖与 Compose 工程惯例不符的规则）
+build:
+  maxIssues: 0
+
+complexity:
+  LongMethod:
+    threshold: 100
+    # 导航图与 Compose 屏是声明式长函数，拆分会降低可读性
+    excludes: ['**/*Screen.kt', '**/*Dialog.kt', '**/BbRenderer.kt', '**/BbParser.kt', '**/AppNav.kt', '**/RootNavHost.kt']
+  CyclomaticComplexMethod:
+    # BBCode 解析器/渲染器为 when 分发表（标签全集）；发布状态机为模式分发；阈值 20
+    threshold: 20
+    excludes: ['**/BbParser.kt', '**/BbRenderer.kt', '**/PublishViewModel.kt', '**/*Screen.kt']
+  NestedBlockDepth:
+    excludes: ['**/BbParser.kt']
+  LargeClass:
+    # SpecRegistry 为端点注册表（按 API_CATALOG 一表一函数），拆分反而降低可维护性
+    excludes: ['**/SpecRegistry.kt']
+  LongParameterList:
+    functionThreshold: 10
+    constructorThreshold: 10
+    ignoreDefaultParameters: true
+    excludes: ['**/*Screen.kt']
+  TooManyFunctions:
+    thresholdInFiles: 25
+    thresholdInClasses: 25
+    thresholdInObjects: 70
+
+naming:
+  MatchingDeclarationName:
+    active: false # Compose 工程惯用一文件多顶层声明（组件+配置类共存）
+  FunctionNaming:
+    # Compose @Composable 函数遵循 PascalCase 惯例（Compose 官方风格）
+    ignoreAnnotated: ['Composable']
+
+style:
+  MagicNumber:
+    active: false # ktlint/评审兜底；协议常量集中管理无需逐数命名
+  MaxLineLength:
+    active: false # 由 ktlint .editorconfig max_line_length=140 统一把关
+  ReturnCount:
+    max: 4
+  UnusedPrivateMember:
+    active: true
+
+exceptions:
+  TooGenericExceptionCaught:
+    # ViewModel/Repository 侧统一把仓库与网络异常转 UI 错误态，捕获 Exception 兜底是全局约定模式
+    active: false
+  SwallowedException:
+    # 登出失败不阻断本地清理等场景刻意吞掉协议异常（有注释说明）
+    ignoredExceptionTypes: ['NgaApiException', 'HttpStatusException']

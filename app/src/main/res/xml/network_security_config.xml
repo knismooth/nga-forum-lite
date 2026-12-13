@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 全部请求使用 HTTPS；仅对图片资源域放开 http（该域只提供 http） -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false" />
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">nga.178.com</domain>
+        <domain includeSubdomains="true">nga.cn</domain>
+        <domain includeSubdomains="true">ngabbs.com</domain>
+        <domain includeSubdomains="true">ngacn.cc</domain>
+        <domain includeSubdomains="true">bigccq.cn</domain>
+    </domain-config>
+</network-security-config>

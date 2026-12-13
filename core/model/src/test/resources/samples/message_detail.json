@@ -1,0 +1,1 @@
+{"code":0,"msg":"","result":[{"id":9001,"did":5001,"user":{"uid":"111","username":"发信人","avatar":""},"subject":"私信标题","content":"消息内容","addTime":"1752600000"},{"id":9002,"did":5001,"user":{"uid":"0","username":""},"subject":"系统消息","content":"系统内容","addTime":"1752600060"}]}

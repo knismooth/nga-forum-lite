@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- debug 专用：信任用户证书，便于 HTTPS 代理调试（release 使用 main 的严格配置） -->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="false">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="true">
+        <domain includeSubdomains="true">nga.178.com</domain>
+        <domain includeSubdomains="true">nga.cn</domain>
+        <domain includeSubdomains="true">ngabbs.com</domain>
+        <domain includeSubdomains="true">ngacn.cc</domain>
+        <domain includeSubdomains="true">bigccq.cn</domain>
+    </domain-config>
+</network-security-config>

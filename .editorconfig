@@ -1,0 +1,20 @@
+# ktlint 1.x 官方风格（与 kotlin.code.style=official 一致）
+root = true
+
+[*]
+charset = utf-8
+end_of_line = lf
+indent_size = 4
+indent_style = space
+insert_final_newline = true
+max_line_length = 140
+trim_trailing_whitespace = true
+
+[*.{yml,yaml}]
+indent_size = 2
+
+[*.{kt,kts}]
+# Compose @Composable 函数遵循 PascalCase 惯例（Compose 官方风格）
+ktlint_function_naming_ignore_when_annotated_with = Composable
+# model 层惯用一文件多实体（DTO 分组文件），文件名规则放行
+ktlint_standard_filename = disabled

@@ -1,0 +1,1 @@
+{"code":0,"msg":"","result":[{"id":7001,"type":"1","text":"张三回复了你的主题","text2":"这是引用内容","time":"1752600000","from_uid":"12345","from_uname":"张三","to_uid":"10086","to_uname":"我","about_id":"1001","about_id2":"20001","hasRead":0},{"id":7002,"type":"10","text":"你有一条新私信","time":"1752600060","hasRead":1}]}

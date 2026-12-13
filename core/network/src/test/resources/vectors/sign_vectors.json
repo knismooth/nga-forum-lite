@@ -1,0 +1,16 @@
+{
+  "_comment": "签名 / 校验和 / 密码加密回归向量：匿名输入（uid、token 为空）与期望输出，算法改动时必须全部通过",
+  "vectors": [
+    { "kind": "sign", "name": "anon_b1_category", "expected": "91b00d467484d59c7f4c35ce7bf3beac", "input": { "uid": "", "token": "", "t": "1752600000", "values": [""], "endpoint": "B1" } },
+    { "kind": "sign", "name": "anon_b3_topic_list", "expected": "e23bdd7e4ba347b3b8c9dc94566d92e7", "input": { "uid": "", "token": "", "t": "1752600123", "values": ["356"], "endpoint": "B3 fid=356" } },
+    { "kind": "sign", "name": "anon_p1_post_list", "expected": "d706b45c39f2ed6ba16dd022722de273", "input": { "uid": "", "token": "", "t": "1752600600", "values": ["1234567", "0", "", "", ""], "endpoint": "P1 tid=1234567" } },
+    { "kind": "sign", "name": "anon_b7_search", "expected": "447a532daa7ba80e2bf1b4269852f8f2", "input": { "uid": "", "token": "", "t": "1752601234", "values": ["米哈游"], "endpoint": "B7 key=米哈游" } },
+    { "kind": "sign", "name": "login_p3_reply", "expected": "7c6b536b18b6a221776ba90b0b8c942e", "input": { "uid": "12345", "token": "abc-token", "t": "1752603600", "values": ["356", "67890", "回复内容"], "endpoint": "P3 fid=356 pid=67890" } },
+    { "kind": "sign", "name": "login_l1_email", "expected": "b2b3e9c9dc5687008389bfc53de92e14", "input": { "uid": "", "token": "", "t": "1752600001", "values": ["user@example.com", "cGFzc3dvcmQ="], "endpoint": "L1 邮箱+密码B64" } },
+    { "kind": "checksum", "name": "logged_in", "expected": "4c44a3a70c49d3313442cb56437e022f1752600000", "input": { "uid": "12345", "t": "1752600000" } },
+    { "kind": "checksum", "name": "anon", "expected": "dc9c861baad61e392e2d9df2f7e7948f1752600042", "input": { "uid": "", "t": "1752600042" } },
+    { "kind": "password", "name": "ascii", "expected": "fReIBXq6e7AG3Njl9tChew==", "input": { "plain": "password123" } },
+    { "kind": "password", "name": "chinese", "expected": "hcDOm8E3IJjYAmzrJV0Tzw==", "input": { "plain": "密码测试" } },
+    { "kind": "password", "name": "special", "expected": "IwNkZO7MilbsY0KOfxhO1A==", "input": { "plain": "p@ss w/rd!" } }
+  ]
+}
